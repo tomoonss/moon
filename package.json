@@ -1,0 +1,19 @@
+{
+  "name": "buyback-price-indexer",
+  "version": "1.0.0",
+  "description": "Indexes PricePoint events from the Buybacktoken contract into Supabase, for historical price-chart data.",
+  "main": "indexer.js",
+  "scripts": {
+    "start": "node indexer.js"
+  },
+  "engines": {
+    "node": ">=20"
+  },
+  "dependencies": {
+    "@supabase/supabase-js": "^2.45.4",
+    "dotenv": "^16.4.5",
+    "ethers": "^5.7.2",
+    "express": "^4.19.2",
+    "ws": "^8.18.0"
+  }
+}
